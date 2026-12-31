@@ -1,0 +1,13 @@
+name: agent-permission-test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  agent-permission-test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Token permission test. Safe to remove."
